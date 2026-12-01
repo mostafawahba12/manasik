@@ -16,7 +16,8 @@
 
     <meta name="language" content="Arabic">
     <meta name="revisit-after" content="7 days">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
     <link rel="canonical" href="https://designs.sys-web.net/manasik/new/">
 
     <!-- Open Graph -->
@@ -80,9 +81,9 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#gallery">معرض الصور</a>
                     </li>
-                    <li class="nav-item">
+                    <!-- <li class="nav-item">
                         <a class="nav-link" href="#testimonials">التقييمات</a>
-                    </li>
+                    </li> -->
                     <li class="nav-item">
                         <a class="nav-link" href="#faq">الأسئلة الشائعة</a>
                     </li>
@@ -95,7 +96,7 @@
     <!-- Hero Section -->
     <header class="hero-section">
         <div class="container">
-            <div class="row align-items-center min-vh-100">
+            <div class="row align-items-center hero-content-row">
                 <div class="col-lg-6 text-lg-right text-center" data-aos="fade-left">
 
                     <span class="badge-feature">
@@ -117,13 +118,14 @@
 
                     <div class="d-flex flex-wrap gap-3 justify-content-lg-start justify-content-center mb-5">
                         <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
-                            class="btn-download-main">
+                            class="btn-download-main" rel="noopener noreferrer">
                             <i class="fab fa-google-play me-2"></i>
                             <div class="text-start">
                                 <small>احصل عليه من</small>
                                 <div class="fw-bold">Google Play</div>
                             </div>
                         </a>
+
                         <a href="#features" class="btn btn-outline-light rounded-4 btn-lg">
                             <i class="fas fa-play-circle me-2"></i>
                             شاهد الشرح
@@ -147,9 +149,8 @@
                 <div class="col-lg-6 text-center" data-aos="fade-right">
 
                     <div class="hero-images">
-                        <img src="./images/scr2.jpeg" alt="شاشة التطبيق 1" class="hero-img hero-img-1">
-                        <img src="./images/scr1.jpeg" alt="شاشة التطبيق 2" class="hero-img hero-img-2">
-                        <!-- <img src="./images/scr3.jpeg" alt="شاشة التطبيق 3" class="hero-img hero-img-3"> -->
+                        <img src="./images/scr2.jpeg" alt="شاشة التطبيق 1" class="hero-img hero-img-1" loading="eager">
+                        <img src="./images/scr3.jpeg" alt="شاشة التطبيق 2" class="hero-img hero-img-2" loading="eager">
                         <div class="hero-shape"></div>
                     </div>
                 </div>
@@ -305,7 +306,8 @@
                                 8500.0 <span>ر.س</span>
                             </div>
                             <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
-                                class="btn btn-outline-primary w-100">طلب الخدمة عبر التطبيق</a>
+                                class="btn btn-outline-primary w-100 btn-order-service" data-service="حج البدل"
+                                rel="noopener noreferrer">طلب الخدمة عبر التطبيق</a>
                         </div>
                     </div>
                 </div>
@@ -329,11 +331,14 @@
                             </ul>
                         </div>
                         <div>
+                            <p> السعر في رمضان : <span class="text-price"> 850 </span> رس</p>
                             <div class="service-price">
-                                800.0 <span>ر.س</span>
+                                <span> السعر على مدار العام </span> 650.0 <span>ر.س</span>
                             </div>
+
                             <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
-                                class="btn btn-outline-primary w-100">طلب الخدمة عبر التطبيق</a>
+                                class="btn btn-outline-primary w-100 btn-order-service" data-service="عمرة البدل"
+                                rel="noopener noreferrer">طلب الخدمة عبر التطبيق</a>
                         </div>
                     </div>
                 </div>
@@ -359,10 +364,12 @@
                         </div>
                         <div>
                             <div class="service-price">
-                                650 <span>ر.س</span>
+                                غير محدد
                             </div>
                             <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
-                                class="btn btn-outline-primary w-100">طلب الخدمة عبر التطبيق</a>
+                                class="btn btn-outline-primary w-100 btn-order-service"
+                                data-service="الكفارات ومحظورات الإحرام" rel="noopener noreferrer">طلب الخدمة عبر
+                                التطبيق</a>
                         </div>
                     </div>
                 </div>
@@ -416,7 +423,7 @@
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials">
+    <!-- <section id="testimonials">
         <div class="container">
             <div class="section-title" data-aos="fade-up">
                 <h2>آراء المستخدمين</h2>
@@ -485,7 +492,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- FAQ Section -->
     <section id="faq" class="faq-section">
@@ -552,11 +559,27 @@
                 <div class="col-lg-8 text-center download-content" data-aos="fade-up">
                     <h2>ابدأ رحلتك الإيمانية اليوم</h2>
                     <p>انضم إلى أكثر من 1,000 مستخدم يستعدون لرحلتهم مع تطبيق مناسك</p>
-                    <p class="mb-5">حمل تطبيق مناسك الآن مجاناً من متجر تطبيقات Google Play</p>
-                    <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank">
-                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/ar_badge_web_generic.png"
-                            alt"Get it on Google Play" style="height: 80px;">
-                    </a>
+                    <p class="mb-4">حمل تطبيق مناسك الآن على هاتفك الذكي</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3 align-items-center">
+                        <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
+                            rel="noopener noreferrer">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/ar_badge_web_generic.png"
+                                alt="احصل عليه من Google Play" style="max-height: 70px; width: auto;">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.puresoft.manasik" target="_blank"
+                            rel="noopener noreferrer">
+                            <img src="./images/images (1).png" alt="احصل عليه من Google Play"
+                                style="max-height: 45px; width: auto;">
+                        </a>
+                        <!-- <a href="#iosDownloadModal" data-bs-toggle="modal" class="btn-download-apple" style="padding: 10px 24px;">
+                            <i class="fab fa-apple me-2" style="font-size: 2rem;"></i>
+                            <div class="text-start">
+                                <small>تحميل لأجهزة</small>
+                                <div class="fw-bold">App Store</div>
+                            </div>
+                            <span class="badge-soon">قريباً</span>
+                        </a> -->
+                    </div>
                 </div>
             </div>
         </div>
@@ -570,10 +593,10 @@
                     <h5>عن مناسك</h5>
                     <p style="color: rgba(255,255,255,0.7); line-height: 1.8;">تطبيق مناسك هو دليلك الرقمي الشامل لأداء
                         مناسك الحج والعمرة بكل يسر وسهولة، وفق السنة النبوية الشريفة.</p>
-                    <p style="color: rgba(255,255,255,0.8); line-height: 1.8; margin-top: 15px; font-size: 0.95rem;">
+                    <!-- <p style="color: rgba(255,255,255,0.8); line-height: 1.8; margin-top: 15px; font-size: 0.95rem;">
                         <i class="fas fa-file-contract text-warning me-2"></i> <strong>رقم السجل التجاري:</strong>
                         1010668749
-                    </p>
+                    </p> -->
                     <p style="color: rgba(255,255,255,0.8); line-height: 1.6; font-size: 0.95rem;">
                         <i class="fas fa-truck text-warning me-2"></i> <strong>مدة تنفيذ الخدمة المتوقعة:</strong> <br>
                         <span class="d-inline-block mt-1 ms-4" style="color: #FDBB2D;">من يوم واحد إلى أسبوع</span><br>
@@ -588,7 +611,7 @@
                         <li><a href="#stats">الإحصائيات</a></li>
                         <li><a href="#services">الخدمات والأسعار</a></li>
                         <li><a href="#gallery">معرض الصور</a></li>
-                        <li><a href="#testimonials">التقييمات</a></li>
+                        <!-- <li><a href="#testimonials">التقييمات</a></li> -->
                         <li><a href="#faq">الأسئلة الشائعة</a></li>
                     </ul>
                 </div>
@@ -615,15 +638,7 @@
                     <h5>وسائل الدفع المقبولة</h5>
                     <div class="payment-logos">
                         <div class="payment-logo-item" title="Mada">
-                            <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="120" height="40" rx="6" fill="#FFFFFF" />
-                                <text x="60" y="27" font-family="'Cairo', sans-serif" font-weight="900" font-size="20"
-                                    fill="#1b305a" text-anchor="middle" style="letter-spacing: 1px;">mada</text>
-                                <path d="M15 15C25 8 40 8 50 15" stroke="#00A59B" stroke-width="3"
-                                    stroke-linecap="round" />
-                                <path d="M70 25C80 32 95 32 105 25" stroke="#FDBB2D" stroke-width="3"
-                                    stroke-linecap="round" />
-                            </svg>
+                            <img src="images/mada.png" class="w-100" alt="mada" title="mada">
                         </div>
                         <div class="payment-logo-item" title="Visa">
                             <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -646,12 +661,15 @@
                 </div>
             </div>
             <div class="footer-bottom text-center">
-                <p class="mb-0">جميع الحقوق محفوظة &copy; 2026 - Puresoft | سجل تجاري: 1010668749</p>
+                <p class="mb-0">جميع الحقوق محفوظة &copy; 2026 - Puresoft
+                    <!-- | سجل تجاري: 1010668749 -->
+                </p>
             </div>
         </div>
     </footer>
 
 
+    <!-- Gallery Modal -->
     <div class="modal fade" id="galleryModal" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content bg-transparent border-0">
@@ -660,36 +678,83 @@
         </div>
     </div>
 
+    <!-- iOS App Store & Direct Booking Modal -->
+    <div class="modal fade" id="iosDownloadModal" tabindex="-1" aria-labelledby="iosDownloadModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-ios-content">
+                <div class="modal-ios-icon">
+                    <i class="fab fa-apple"></i>
+                </div>
+                <h3 class="modal-ios-title" id="iosDownloadModalLabel">تطبيق مناسك لأجهزة الآيفون</h3>
+                <p class="modal-ios-text">
+                    نسعد باهتمامكم الكريم! تطبيق <strong>مناسك</strong> لأجهزة Apple (iOS) قيد الاعتماد النهائي ومتاح
+                    قريباً جداً على متجر <strong>App Store</strong>.
+                    <br><br>
+                    <strong>يمكنكم طلب وحجز جميع الخدمات فوراً:</strong>
+                </p>
+                <a href="https://wa.me/966566055440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B9%D8%A8%D8%B1%20%D9%85%D9%86%D8%A7%D8%B3%D9%83"
+                    target="_blank" rel="noopener noreferrer" class="btn-ios-whatsapp">
+                    <i class="fab fa-whatsapp fs-5"></i>
+                    طلب الخدمة مباشرة عبر واتساب
+                </a>
+                <a href="tel:+966566055440" class="btn-ios-call">
+                    <i class="fas fa-phone-alt"></i>
+                    الاتصال المباشر لخدمة العملاء
+                </a>
+                <div class="mt-4 pt-2 border-top">
+                    <a href="contact-us.html" class="text-muted small text-decoration-underline">أو أرسل لنا عبر نموذج
+                        التواصل بالموقع</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
-        // Initialize AOS
-        AOS.init({
-            duration: 1000,
-            once: true,
-            offset: 100
-        });
+        // Initialize AOS with mobile safety
+        try {
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 20,
+                disable: window.innerWidth < 768
+            });
+        } catch (err) {
+            console.warn('AOS initialization bypassed:', err);
+        }
+
+        // iOS Safari & Mobile fail-safe: Ensure elements never stay hidden (opacity: 0)
+        setTimeout(function () {
+            document.documentElement.classList.add('aos-fallback');
+            document.querySelectorAll('[data-aos]').forEach(function (el) {
+                el.classList.add('aos-animate');
+            });
+        }, 350);
 
         // Navbar scroll effect
         window.addEventListener('scroll', function () {
             const navbar = document.querySelector('.navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
+            if (navbar) {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
             }
-        });
+        }, { passive: true });
 
         // Counter animation
         function animateCounter(element) {
             const target = parseInt(element.getAttribute('data-target'));
-            const current = parseInt(element.innerText);
-            const increment = target / 50;
+            const current = parseInt(element.innerText) || 0;
+            const increment = target / 40;
 
             if (current < target) {
                 element.innerText = Math.ceil(current + increment);
-                setTimeout(() => animateCounter(element), 20);
+                setTimeout(() => animateCounter(element), 25);
             } else {
                 element.innerText = target;
             }
@@ -701,51 +766,77 @@
         let animated = false;
 
         function checkStatsView() {
-            if (!animated && statsSection.getBoundingClientRect().top < window.innerHeight) {
+            if (!animated && statsSection && statsSection.getBoundingClientRect().top < window.innerHeight) {
                 counters.forEach(counter => animateCounter(counter));
                 animated = true;
             }
         }
 
-        window.addEventListener('scroll', checkStatsView);
+        window.addEventListener('scroll', checkStatsView, { passive: true });
         window.addEventListener('load', checkStatsView);
+        setTimeout(checkStatsView, 500);
 
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
+        // Detect iOS (iPhone, iPad, iPod)
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-                    // Close mobile menu if open
-                    const navbarCollapse = document.getElementById('navbarMain');
-                    if (navbarCollapse.classList.contains('show')) {
-                        navbarCollapse.classList.remove('show');
+        // Handle service order buttons intelligently for iOS users
+        document.querySelectorAll('.btn-order-service').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                if (isIOS) {
+                    e.preventDefault();
+                    const iosModalEl = document.getElementById('iosDownloadModal');
+                    if (iosModalEl) {
+                        const iosModal = bootstrap.Modal.getInstance(iosModalEl) || new bootstrap.Modal(iosModalEl);
+                        iosModal.show();
                     }
                 }
             });
         });
 
-        // Gallery image click effect
-        document.querySelectorAll('.gallery-item').forEach(item => {
-            item.addEventListener('click', function () {
-                const imgSrc = this.querySelector('img').src;
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId && targetId !== '#' && !targetId.includes('Modal')) {
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        const navHeight = document.querySelector('.navbar').offsetHeight || 70;
+                        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
 
-                console.log('Open image:', imgSrc);
+                        // Close mobile menu cleanly if open
+                        const navbarCollapse = document.getElementById('navbarMain');
+                        if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                            if (bsCollapse) {
+                                bsCollapse.hide();
+                            } else {
+                                navbarCollapse.classList.remove('show');
+                            }
+                        }
+                    }
+                }
             });
         });
+
+        // Gallery modal preview
+        const galleryModalEl = document.getElementById('galleryModal');
+        const modalImg = document.getElementById('modalImage');
+        const galleryModal = galleryModalEl ? new bootstrap.Modal(galleryModalEl) : null;
+
         document.querySelectorAll('.gallery-item').forEach(item => {
             item.addEventListener('click', function () {
-                const imgSrc = this.querySelector('img').src;
-
-                document.getElementById('modalImage').src = imgSrc;
-
-                const modal = new bootstrap.Modal(document.getElementById('galleryModal'));
-                modal.show();
+                const img = this.querySelector('img');
+                if (img && modalImg && galleryModal) {
+                    modalImg.src = img.src;
+                    modalImg.alt = img.alt || 'معاينة شاشة التطبيق';
+                    galleryModal.show();
+                }
             });
         });
     </script>
